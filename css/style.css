@@ -1,0 +1,263 @@
+/* ================= BASE ================= */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #000610;
+  font-family: "Montserrat", sans-serif;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ================= HERO ================= */
+.hero {
+  min-height: 100vh;
+  background: url("/static/bg.png") center center / cover no-repeat;
+  display: flex;
+  align-items: flex-start;
+  padding-top: clamp(60px, 8vw, 120px);
+}
+
+.hero h1 {
+  font-weight: 800;
+  font-size: 1.7rem;
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 768px) {
+  .hero h1 {
+    font-size: 3rem;
+  }
+}
+@media (min-width: 1200px) {
+  .hero h1 {
+    font-size: 3.6rem;
+  }
+}
+
+.hero-list {
+  list-style: disc;
+  padding-left: 1.2rem;
+  margin: 0;
+}
+
+.hero-list li {
+  font-weight: 500;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+  font-size: 1.05rem;
+}
+
+@media (min-width: 768px) {
+  .hero-list li {
+    font-size: 1.5rem;
+  }
+}
+@media (min-width: 1200px) {
+  .hero-list li {
+    font-size: 1.9rem;
+  }
+}
+
+.hero-card {
+  background: #e9e9ea;
+  border-radius: 28px;
+  padding: 2.5rem;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100%;
+}
+
+.hero-card h5 {
+  color: #111;
+  font-weight: 700;
+  font-size: 1.8rem;
+}
+
+.hero-card .btn {
+  margin-top: auto;
+  width: 100%;
+  padding: 1rem;
+  font-weight: 700;
+  font-size: 1.1rem;
+  border-radius: 28px;
+  border: none;
+  background: linear-gradient(180deg, #157cff, #0b5ed7);
+  color: white;
+  box-shadow: 0 6px 18px rgba(21,124,255,0.35);
+}
+
+.hero-card .btn:hover {
+  opacity: 0.95;
+}
+
+@media (max-width: 767px) {
+  .hero-card {
+    text-align: center;
+    padding: 1.5rem;
+  }
+}
+
+
+/* ================= ABOUT ================= */
+.about {
+  background: linear-gradient(180deg, #050a19 0%, #040816 100%);
+}
+
+
+.about .row {
+  align-items: stretch;
+}
+
+.about-text {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.about p {
+  font-size: 1.3rem;
+  line-height: 1.8;
+  margin-bottom: 0;
+}
+
+
+/* ================= FEATURES ================= */
+.features {
+  background:
+    radial-gradient(
+      70% 90% at 50% 0%,
+      rgba(85, 107, 255, 0.18),
+      transparent 70%
+    ),
+    linear-gradient(180deg, #040b20 0%, #020617 100%);
+}
+
+.features-title {
+  color: #ffffff;
+  font-size: 2.2rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .features-title {
+    font-size: 2.5rem;
+  }
+}
+
+.feature-item {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.feature-image {
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 24px;
+  margin-bottom: 18px;
+}
+
+.feature-image img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  background: #fff;
+}
+
+.feature-title {
+  color: #ffffff;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.feature-text {
+  color: #cbd5e1;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+
+/* ================= CONTACTS ================= */
+.contacts {
+  background: #dcdcdc;
+}
+
+.contacts-box {
+  background: #0a0f1f;
+  border-radius: 24px;
+}
+
+.contacts-box h3 {
+  font-weight: 700;
+}
+
+.contacts-box p {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+@media (min-width: 1400px) {
+  .container-xxl {
+    max-width: 1600px;
+  }
+}
+
+.signup-modal {
+  border-radius: 24px;
+  padding: 10px;
+}
+
+.signup-modal .modal-title {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.signup-modal .form-control {
+  padding: 14px 16px;
+  font-size: 16px;
+  border-radius: 12px;
+}
+
+.signup-modal .btn-primary {
+  padding: 14px;
+  font-size: 18px;
+  border-radius: 14px;
+}
+
+
+.signup-btn {
+  width: 100%;
+  padding: 0.9rem 1.2rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  border-radius: 28px;
+  border: none;
+
+  background: linear-gradient(180deg, #0b79ff, #0a63d9);
+  color: #fff;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+/* hover */
+.signup-btn:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 12px 30px rgba(11, 121, 255, 0.45);
+}
+
+/* click */
+.signup-btn:active {
+  transform: scale(0.97);
+}
